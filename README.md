@@ -44,7 +44,7 @@ Select any folder in the file tree. The tool queues every Java file in that fold
 
 ```bash
 git clone https://github.com/john-luehrs/automation-auditor-demo
-cd ondemand-auditor-demo
+cd automation-auditor-demo
 npm install
 node server.js
 ```
