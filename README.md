@@ -43,7 +43,7 @@ Select any folder in the file tree. The tool queues every Java file in that fold
 ## Quick start (demo mode)
 
 ```bash
-git clone https://github.com/john-luehrs/ondemand-auditor-demo
+git clone https://github.com/john-luehrs/automation-auditor-demo
 cd ondemand-auditor-demo
 npm install
 node server.js
